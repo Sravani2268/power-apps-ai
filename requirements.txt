@@ -1,0 +1,6 @@
+click
+google-generativeai
+python-dotenv
+rich
+pytest
+streamlit
